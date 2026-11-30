@@ -131,19 +131,38 @@
         .voltar {
             display: inline-flex;
             align-items: center;
+            justify-content: center;
             gap: 10px;
-            padding: 11px 14px;
+            min-height: 48px;
+            max-width: 100%;
+            box-sizing: border-box;
+            padding: 12px 20px;
             margin-bottom: 28px;
-            border: 1px solid var(--borda);
-            border-radius: 11px;
-            background: white;
-            font-size: 14px;
-            font-weight: bold;
+            background: #d9362b;
+            color: #ffffff;
+            border: 1px solid transparent;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 700;
+            line-height: 1.4;
+            text-decoration: none;
+            transition: background 0.2s ease;
         }
 
         .voltar:hover {
-            background: #fff0ed;
-            color: var(--vermelho);
+            background: #b92b22;
+            color: #ffffff;
+        }
+
+        .voltar:focus-visible {
+            outline: 3px solid #b92b22;
+            outline-offset: 3px;
+        }
+
+        @media (max-width: 600px) {
+            .voltar {
+                width: 100%;
+            }
         }
 
         .titulo-pagina {
